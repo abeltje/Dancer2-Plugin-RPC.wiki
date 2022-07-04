@@ -4,8 +4,10 @@ Dancer2::Plugin::RPC - Namespace for XMLRPC, JSONRPC2 and RESTRPC plugins
 
 # DESCRIPTION
 
-This module contains plugins for [Dancer2](https://metacpan.org/pod/Dancer2): [Dancer2::Plugin::RPC::XML](https://metacpan.org/pod/Dancer2%3A%3APlugin%3A%3ARPC%3A%3AXML),
-[Dancer2::Plugin::RPC::JSON](https://metacpan.org/pod/Dancer2%3A%3APlugin%3A%3ARPC%3A%3AJSON) and [Dancer2::Plugin::RPC::REST](https://metacpan.org/pod/Dancer2%3A%3APlugin%3A%3ARPC%3A%3AREST).
+This module contains plugins for [Dancer2](https://metacpan.org/pod/Dancer2): [Dancer2::Plugin::RPC::XMLRPC](https://metacpan.org/pod/Dancer2%3A%3APlugin%3A%3ARPC%3A%3AXMLRPC),
+[Dancer2::Plugin::RPC::JSONRPC](https://metacpan.org/pod/Dancer2%3A%3APlugin%3A%3ARPC%3A%3AJSONRPC) and [Dancer2::Plugin::RPC::RESTRPC](https://metacpan.org/pod/Dancer2%3A%3APlugin%3A%3ARPC%3A%3ARESTRPC).
+
+Each plugin adds a **POST** route-handler for a given *endpoint* that determines if the RPC-call can behandled. If not, it will `pass()` the request on for a next handler. If this looks like a handleable request, a callback - when configured - is called to determine whether the execution can continue. If so the code from the dispatch-table is wrapped in the code-wrapper and executed.
 
 ## Dancer2::Plugin::RPC::XML
 

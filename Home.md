@@ -1,4 +1,4 @@
- NAME
+# NAME
 
 Dancer2::Plugin::RPC - Namespace for XMLRPC, JSONRPC2 and RESTRPC plugins
 

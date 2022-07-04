@@ -1,0 +1,1 @@
+_&copy; MMXXII - Abe Timmerman <abeltje@cpan.org>_

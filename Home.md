@@ -55,6 +55,7 @@ The dispatch table is build by endpoint.
 ```perl
         =for xmlrpc <method_name> <sub_name>
 ```
+
     The **arguments** argument must be an Arrayref with module names. The
     POD-directive must be in the same file as the code!
 
